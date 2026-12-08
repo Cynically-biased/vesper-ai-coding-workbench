@@ -18,7 +18,7 @@ I wanted to work with AI without keeping a separate terminal open for each agent
 
 ## Get started
 
-1. **Install Vesper.** On the latest release, open **Assets** and download `Vesper.Setup.1.3.0.x64.exe` or the equivalent installer for the current version. Run the installer and open Vesper from the Start menu. [Windows downloads](https://github.com/Cynically-biased/vesper-ai-coding-workbench/releases/latest)
+1. **Install Vesper.** On the latest release, open **Assets** and download `Vesper.Setup.<version>.x64.exe` or the equivalent installer for the current version. Run the installer and open Vesper from the Start menu. [Windows downloads](https://github.com/Cynically-biased/vesper-ai-coding-workbench/releases/latest)
 2. **Set up one AI agent.** Install Codex CLI or Claude Code and sign in using its own setup guide. Vesper uses the agent installed on your PC. [Codex CLI setup](https://developers.openai.com/codex/cli/) · [Claude Code setup](https://code.claude.com/docs/en/setup)
 3. **Install tmux on Windows.** Vesper uses tmux to keep agent chats running while you switch tabs. Open PowerShell and run the command below.
 4. **Install Git for Windows** for the project terminal and Git tools. If Vesper was open during setup, close and reopen it so it can find the new tools. [Git for Windows](https://gitforwindows.org/)
@@ -57,6 +57,15 @@ Open **Files** to read what the agent wrote. You can open the HTML file from Win
 Drag tabs to the edge of a pane to split the workspace. Drag a supported tab such as Chat, Files, or Preview beyond the window to detach it. Drop it back onto a pane to redock it. In Game Dev Mode, the game toolbar lets you select a browser, desktop, or engine target and control the playtest.
 
 Right-click the Vesper mascot and choose **Stay here** if you’d like her to keep reacting from one spot. You can hide her in **Settings → Appearance**.
+
+## Run or debug a Python file
+
+Open a saved Python file in **Files**. The editor toolbar shows **Run** and **Debug** while a Python file is active.
+
+- **Run** uses the project's selected interpreter. Output appears in **Terminal**, where you can switch between Python output and your project shell.
+- **Debug** starts Vesper's debugger for the open file. Set breakpoint line numbers in the Python dialog to pause and inspect variables. Save edits before running or debugging.
+
+Use **Menu → Python** to choose an interpreter or virtual environment. For a Django or FastAPI app you want to open in Preview, use **Services → Project Web Server**.
 
 ## If you get stuck
 
